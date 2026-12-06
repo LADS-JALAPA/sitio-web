@@ -5,62 +5,60 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>LADS Soluciones Tecnológicas</title>
   <meta name="description" content="Software como servicio para municipalidades de Guatemala: transporte público con rastreo GPS en tiempo real.">
+  <meta property="og:title" content="LADS Soluciones Tecnológicas">
+  <meta property="og:description" content="El bus municipal, en tiempo real. Software como servicio para municipalidades de Guatemala.">
+  <meta property="og:image" content="https://lads.com.gt/img/mibus-jalapa.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap">
   <link rel="stylesheet" href="estilos.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <header class="nav">
     <div class="ancho">
-      <a class="marca" href="/">LADS</a>
+      <a class="marca" href="/"><i></i>LADS</a>
       <nav aria-label="Principal">
-        <a href="#transporte">Transporte</a>
-        <a href="#servicio">Servicio</a>
+        <a href="#vistas">Producto</a>
+        <a href="#trabajos" class="opcional">Trabajos</a>
+        <a href="#servicio" class="opcional">Servicio</a>
         <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
+    <!-- Portada -->
     <section class="portada">
       <div class="ancho">
-        <p class="antetitulo">Transporte municipal</p>
-        <h1>El bus, en tiempo real.</h1>
-        <p class="bajada">Los vecinos ven dónde viene el bus y cuánto falta para que llegue a su parada.</p>
-        <div class="acciones">
+        <p class="antetitulo aparece">Transporte municipal</p>
+        <h1 class="aparece d1">El bus,<br><span class="degradado">en tiempo real.</span></h1>
+        <p class="bajada aparece d2">Los vecinos ven dónde viene el bus y cuánto falta para que llegue a su parada.</p>
+        <div class="acciones aparece d3">
           <a class="pastilla" href="#contacto">Contáctenos</a>
-          <a class="mas" href="#transporte">Ver cómo funciona</a>
+          <a class="mas" href="https://mibusjalapa.lat" target="_blank" rel="noopener">Verlo funcionando</a>
         </div>
 
-        <div class="escena" aria-hidden="true">
-          <div class="telefono">
+        <div class="escena aparece d3" aria-hidden="true">
+          <div class="telefono inclinable">
             <div class="pantalla">
               <div class="isla"></div>
               <svg viewBox="0 0 300 630" preserveAspectRatio="xMidYMid slice">
-                <g class="calle" stroke-width="14">
-                  <path d="M-20 140 H320"/><path d="M-20 300 H320"/><path d="M-20 470 H320"/>
-                  <path d="M70 -20 V650"/><path d="M200 -20 V650"/>
-                </g>
-                <g class="calle" stroke-width="7">
-                  <path d="M-20 220 H320"/><path d="M-20 390 H320"/><path d="M135 -20 V650"/><path d="M265 -20 V650"/>
-                </g>
+                <g class="calle" stroke-width="14"><path d="M-20 140 H320"/><path d="M-20 300 H320"/><path d="M-20 470 H320"/><path d="M70 -20 V650"/><path d="M200 -20 V650"/></g>
+                <g class="calle" stroke-width="7"><path d="M-20 220 H320"/><path d="M-20 390 H320"/><path d="M135 -20 V650"/><path d="M265 -20 V650"/></g>
                 <path id="trazado" class="ruta" d="M70 40 V140 H200 V300 H70 V470 H265 V560"/>
-                <circle class="parada" cx="70" cy="140" r="8"/>
-                <circle class="parada" cx="200" cy="220" r="8"/>
-                <circle class="parada" cx="135" cy="300" r="8"/>
-                <circle class="parada" cx="70" cy="390" r="8"/>
-                <circle class="parada" cx="200" cy="470" r="8"/>
+                <circle class="parada" cx="70" cy="140" r="8"/><circle class="parada" cx="200" cy="220" r="8"/><circle class="parada" cx="135" cy="300" r="8"/><circle class="parada" cx="70" cy="390" r="8"/><circle class="parada" cx="200" cy="470" r="8"/>
                 <g>
                   <circle class="bus-halo" r="20"><animate attributeName="r" values="14;24;14" dur="2.4s" repeatCount="indefinite"/></circle>
                   <circle class="bus" r="10"/>
-                  <animateMotion dur="16s" repeatCount="indefinite" rotate="0"><mpath href="#trazado"/></animateMotion>
+                  <animateMotion dur="16s" repeatCount="indefinite"><mpath href="#trazado"/></animateMotion>
                 </g>
               </svg>
-              <div class="tarjeta-eta">
+              <div class="hoja">
                 <small>Parada Parque Central</small>
-                <strong>4 min</strong>
-                <span>Ruta 1 · el bus viene en camino</span>
+                <strong id="eta">4 min</strong>
+                <span class="verde">Ruta 1 · el bus viene en camino</span>
+                <div class="barra"><b id="eta-barra"></b></div>
               </div>
             </div>
           </div>
@@ -68,64 +66,165 @@
       </div>
     </section>
 
+    <!-- Cifras -->
     <section class="cifras" aria-label="El sistema en números">
       <div class="ancho">
-        <div class="cifra"><strong>3,700</strong><span>posiciones GPS al día por bus</span></div>
-        <div class="cifra"><strong>24/7</strong><span>sistema en línea</span></div>
-        <div class="cifra"><strong>1 día</strong><span>entre cada respaldo de los datos</span></div>
-        <div class="cifra"><strong>5 rutas</strong><span>incluidas en el servicio</span></div>
+        <div class="cifra aparece"><strong data-contar="3700" data-miles="1">3,700</strong><span>posiciones GPS al día por bus</span></div>
+        <div class="cifra aparece d1"><strong>24/7</strong><span>sistema en línea</span></div>
+        <div class="cifra aparece d2"><strong>Diario</strong><span>respaldo verificado de los datos</span></div>
+        <div class="cifra aparece d3"><strong data-contar="5" data-sufijo=" rutas">5 rutas</strong><span>incluidas en el servicio</span></div>
       </div>
     </section>
 
-    <section id="transporte" class="mosaicos" aria-label="Partes del sistema">
-      <div class="rejilla">
-        <article class="mosaico oscuro">
-          <span class="etiqueta">Pasajeros</span>
-          <h2>Sepa cuándo llega.</h2>
-          <p>Mapa en vivo, rutas, paradas y tiempo estimado de llegada desde el teléfono, sin descargar nada.</p>
-          <ul><li>Aviso al conductor de que hay personas esperando</li><li>Notificación cuando el bus se acerca</li></ul>
-        </article>
-        <article class="mosaico">
-          <span class="etiqueta">Conductores</span>
-          <h2>El recorrido, a la vista.</h2>
-          <p>Paradas con personas esperando, paradas atendidas y la carga del bus en un panel sencillo.</p>
-          <ul><li>Registro de subidas y bajadas</li><li>Pensado para usarse en ruta</li></ul>
-        </article>
-        <article class="mosaico">
-          <span class="etiqueta">Municipalidad</span>
-          <h2>Datos para decidir.</h2>
-          <p>Administración de rutas, paradas, buses y conductores, con históricos de recorridos y de demanda por parada.</p>
-          <ul><li>Exportación de datos</li><li>Conductores sin límite</li></ul>
-        </article>
-        <article class="mosaico oscuro">
-          <span class="etiqueta">Equipo a bordo</span>
-          <h2>Instalado y conectado.</h2>
-          <p>Suministramos, instalamos y configuramos el rastreador GPS y la conectividad de cada bus.</p>
-          <ul><li>Chip de datos incluido</li><li>Instalación por nuestra cuenta</li></ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="servicio" class="servicio">
+    <!-- Tres vistas -->
+    <section id="vistas" class="vistas">
       <div class="ancho">
-        <h2>Software como servicio.</h2>
-        <p class="bajada">Una cuota mensual. Nosotros lo mantenemos funcionando.</p>
-        <div class="incluye">
-          <div><h3>Alojamiento</h3><p>Servidores en la nube, dominio y certificados de seguridad.</p></div>
-          <div><h3>Monitoreo</h3><p>Alertas automáticas si algo falla, de día y de noche.</p></div>
-          <div><h3>Respaldos</h3><p>Copia diaria de la base de datos, verificada cada noche.</p></div>
-          <div><h3>Soporte</h3><p>Atención de 6:00 a 22:00 y horas de mejoras incluidas cada mes.</p></div>
+        <h2 class="aparece">Un sistema.<br>Tres vistas.</h2>
+        <p class="bajada aparece d1">Cada persona ve lo que necesita: el pasajero, el conductor y la municipalidad.</p>
+        <div class="segmentos aparece d2" role="tablist" aria-label="Vistas del sistema">
+          <span class="indicador" aria-hidden="true"></span>
+          <button role="tab" id="t-pasajero" aria-controls="v-pasajero" aria-selected="true">Pasajero</button>
+          <button role="tab" id="t-conductor" aria-controls="v-conductor" aria-selected="false" tabindex="-1">Conductor</button>
+          <button role="tab" id="t-muni" aria-controls="v-muni" aria-selected="false" tabindex="-1">Municipalidad</button>
+        </div>
+
+        <div class="vistas-cuerpo">
+          <div class="escena" aria-hidden="true">
+            <div class="telefono inclinable">
+              <div class="pantalla">
+                <div class="isla"></div>
+                <div class="capa" data-vista="pasajero">
+                  <div class="ui">
+                    <h4>Paradas cercanas</h4>
+                    <div class="fila"><div><b>Parque Central</b><small>Ruta 1 · a 120 m</small></div><span class="chip">4 min</span></div>
+                    <div class="fila"><div><b>Mercado Municipal</b><small>Ruta 1 · a 450 m</small></div><span class="chip">9 min</span></div>
+                    <div class="fila"><div><b>Terminal</b><small>Ruta 2 · a 800 m</small></div><span class="chip gris">16 min</span></div>
+                    <div class="fila"><div><b>Avisar al conductor</b><small>Hay personas esperando</small></div><span class="chip">Reservado</span></div>
+                  </div>
+                </div>
+                <div class="capa" data-vista="conductor" hidden>
+                  <div class="ui">
+                    <h4>Recorrido · Ruta 1</h4>
+                    <div class="fila"><div><small>Pasajeros a bordo</small><span class="grande">18</span></div><span class="chip">de 25</span></div>
+                    <div class="fila"><div><b>Parque Central</b><small>3 personas esperando</small></div><span class="chip">Siguiente</span></div>
+                    <div class="fila"><div><b>Mercado Municipal</b><small>1 persona esperando</small></div><span class="chip gris">Después</span></div>
+                    <div class="fila"><div><b>Escuela Normal</b><small>Atendida 07:42</small></div><span class="chip gris">Lista</span></div>
+                  </div>
+                </div>
+                <div class="capa" data-vista="muni" hidden>
+                  <div class="ui">
+                    <h4>Demanda de hoy</h4>
+                    <div class="fila"><div><small>Reservas atendidas</small><span class="grande">142</span></div><span class="chip">+12%</span></div>
+                    <div class="fila" style="display:block;padding:0">
+                      <div class="barras"><span style="height:35%"></span><span style="height:60%;animation-delay:.05s"></span><span style="height:90%;animation-delay:.1s"></span><span style="height:70%;animation-delay:.15s"></span><span style="height:45%;animation-delay:.2s"></span><span style="height:55%;animation-delay:.25s"></span><span style="height:80%;animation-delay:.3s"></span><span style="height:40%;animation-delay:.35s"></span></div>
+                    </div>
+                    <div class="fila"><div><b>Buses en ruta</b><small>Ruta 1 y Ruta 2</small></div><span class="chip">2 activos</span></div>
+                    <div class="fila"><div><b>Exportar datos</b><small>Recorridos y demanda</small></div><span class="chip gris">CSV</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-texto">
+            <div role="tabpanel" id="v-pasajero" aria-labelledby="t-pasajero">
+              <h3>Sepa cuándo llega.</h3>
+              <p>Mapa en vivo, rutas, paradas y tiempo estimado de llegada desde el teléfono, sin descargar nada.</p>
+              <ul><li>Paradas cercanas ordenadas por distancia</li><li>Aviso al conductor de que hay personas esperando</li><li>Notificación cuando el bus se acerca</li></ul>
+            </div>
+            <div role="tabpanel" id="v-conductor" aria-labelledby="t-conductor" hidden>
+              <h3>El recorrido, a la vista.</h3>
+              <p>El conductor sabe en qué paradas lo esperan y lleva la cuenta de quién sube y quién baja.</p>
+              <ul><li>Paradas con personas esperando</li><li>Registro de paradas atendidas</li><li>Carga del bus en todo momento</li></ul>
+            </div>
+            <div role="tabpanel" id="v-muni" aria-labelledby="t-muni" hidden>
+              <h3>Datos para decidir.</h3>
+              <p>La municipalidad administra rutas, paradas, buses y conductores, y mide la demanda real de cada parada.</p>
+              <ul><li>Históricos de recorridos y de demanda</li><li>Conductores sin límite</li><li>Exportación de datos</li></ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Como funciona -->
+    <section class="flujo" aria-labelledby="flujo-titulo">
+      <div class="ancho">
+        <h2 id="flujo-titulo" class="titulo-seccion aparece">Del bus a su teléfono.</h2>
+        <p class="bajada-seccion aparece d1">En segundos, sin que nadie tenga que hacer nada.</p>
+        <div class="pasos">
+          <div class="paso aparece">
+            <div class="icono"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="3"/><path d="M3 11h18M7 17v2M17 17v2"/><circle cx="7.5" cy="14" r=".8"/><circle cx="16.5" cy="14" r=".8"/></svg></div>
+            <h3>El GPS del bus</h3>
+            <p>Un rastreador instalado en el bus envía su posición por la red celular.</p>
+          </div>
+          <div class="paso aparece d1">
+            <div class="icono"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="7" rx="2"/><rect x="4" y="14" width="16" height="7" rx="2"/><path d="M8 6.5h.01M8 17.5h.01"/></svg></div>
+            <h3>Nuestros servidores</h3>
+            <p>Reciben la posición, calculan el tiempo de llegada y avisan a quien espera.</p>
+          </div>
+          <div class="paso aparece d2">
+            <div class="icono"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+            <h3>Su teléfono</h3>
+            <p>El vecino ve el bus moverse en el mapa y cuántos minutos faltan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mosaicos -->
+    <section class="mosaicos" aria-label="Lo que incluye">
+      <div class="rejilla">
+        <article class="mosaico oscuro aparece"><span class="etiqueta">Equipo a bordo</span><h3>Instalado y conectado.</h3><p>Suministramos, instalamos y configuramos el rastreador GPS y la conectividad de cada bus.</p></article>
+        <article class="mosaico aparece d1"><span class="etiqueta">Seguridad</span><h3>Datos protegidos.</h3><p>Conexiones cifradas, acceso restringido y una copia de la base de datos cada día.</p></article>
+        <article class="mosaico aparece"><span class="etiqueta">Crecimiento</span><h3>Más rutas, más buses.</h3><p>Hasta cinco rutas incluidas y conductores sin límite. Cada bus nuevo se conecta en una visita.</p></article>
+        <article class="mosaico oscuro aparece d1"><span class="etiqueta">Sin instalar nada</span><h3>Abre en cualquier teléfono.</h3><p>Funciona desde el navegador, en Android y en iPhone, con un enlace o un código QR en la parada.</p></article>
+      </div>
+    </section>
+
+    <!-- Trabajos -->
+    <section id="trabajos" class="trabajos">
+      <div class="ancho">
+        <h2 class="titulo-seccion aparece">Nuestros trabajos.</h2>
+        <p class="bajada-seccion aparece d1">Sistemas reales, funcionando todos los días.</p>
+        <a class="proyecto aparece d2" href="https://mibusjalapa.lat" target="_blank" rel="noopener">
+          <div class="navegador">
+            <div class="barra-nav"><i></i><i></i><i></i><span>mibusjalapa.lat</span></div>
+            <img src="img/mibus-jalapa.webp" alt="Pantalla de inicio de Mi Bus Jalapa" width="1440" height="760" loading="lazy">
+          </div>
+          <div class="proyecto-texto">
+            <span class="etiqueta">Municipalidad de Jalapa</span>
+            <h3>Mi Bus Jalapa</h3>
+            <p>Sistema de transporte con el bus eléctrico de Jalapa en el mapa en tiempo real, tiempo de llegada, aviso al conductor y panel para la municipalidad.</p>
+            <div class="etiquetas"><span>Transporte público</span><span>GPS en tiempo real</span><span>2026</span></div>
+            <span class="visitar mas">Visitar el sitio</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Servicio -->
+    <section id="servicio" class="servicio">
+      <div class="ancho">
+        <h2 class="titulo-seccion aparece">Software como servicio.</h2>
+        <p class="bajada-seccion aparece d1">Una cuota mensual. Nosotros lo mantenemos funcionando.</p>
+        <div class="incluye">
+          <div class="aparece"><h3>Alojamiento</h3><p>Servidores en la nube, dominio y certificados de seguridad.</p></div>
+          <div class="aparece d1"><h3>Monitoreo</h3><p>Alertas automáticas si algo falla, de día y de noche.</p></div>
+          <div class="aparece d2"><h3>Respaldos</h3><p>Copia diaria de la base de datos, verificada cada noche.</p></div>
+          <div class="aparece d3"><h3>Soporte</h3><p>Atención de 6:00 a 22:00 y horas de mejoras incluidas cada mes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
     <section id="contacto" class="contacto">
       <div class="ancho">
-        <h2>Hablemos.</h2>
-        <p class="bajada">Llevamos el sistema a su municipio.</p>
-        <div class="datos">
-          <div><small>Correo</small><a href="mailto:contacto@lads.com.gt">contacto@lads.com.gt</a></div>
-          <div><small>Teléfono</small><a href="tel:+50247559757">+502 4755 9757</a></div>
+        <h2 class="titulo-seccion aparece">Hablemos.</h2>
+        <p class="bajada-seccion aparece d1">Llevamos el sistema a su municipio.</p>
+        <div class="datos aparece d2">
+          <div><small>Correo</small><a href="mailto:contacto@lads.com.gt">contacto@lads.com.gt</a><button class="copiar" type="button" data-copiar="contacto@lads.com.gt">Copiar</button></div>
+          <div><small>Teléfono</small><a href="tel:+50247559757">+502 4755 9757</a><button class="copiar" type="button" data-copiar="+502 4755 9757">Copiar</button></div>
           <div><small>Ubicación</small><span>Jalapa, Guatemala</span></div>
         </div>
       </div>
@@ -138,10 +237,99 @@
       <a href="privacidad.html">Política de privacidad</a>
     </div>
   </footer>
+
   <script>
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.querySelectorAll('svg').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+  (function () {
+    var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Borde de la barra al bajar
+    var nav = document.querySelector('.nav');
+    function bordeNav() { nav.classList.toggle('con-borde', window.scrollY > 8); }
+    window.addEventListener('scroll', bordeNav, { passive: true }); bordeNav();
+
+    // Aparicion al hacer scroll
+    var aparecen = document.querySelectorAll('.aparece');
+    if ('IntersectionObserver' in window && !quieto) {
+      var io = new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      aparecen.forEach(function (el) { io.observe(el); });
+    } else { aparecen.forEach(function (el) { el.classList.add('visible'); }); }
+
+    // Contadores
+    function contar(el) {
+      var fin = +el.dataset.contar, suf = el.dataset.sufijo || '', miles = el.dataset.miles, t0 = null;
+      function paso(t) {
+        if (!t0) t0 = t; var p = Math.min((t - t0) / 1400, 1), v = Math.round(fin * (1 - Math.pow(1 - p, 3)));
+        el.textContent = (miles ? v.toLocaleString('en-US') : v) + suf; if (p < 1) requestAnimationFrame(paso);
+      }
+      requestAnimationFrame(paso);
     }
+    if ('IntersectionObserver' in window && !quieto) {
+      var ioc = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { contar(e.target); ioc.unobserve(e.target); } }); }, { threshold: 0.6 });
+      document.querySelectorAll('[data-contar]').forEach(function (el) { ioc.observe(el); });
+    }
+
+    // Minutos que bajan en la portada
+    var eta = document.getElementById('eta'), barra = document.getElementById('eta-barra'), min = 4;
+    if (!quieto) setInterval(function () { min = min <= 1 ? 4 : min - 1; eta.textContent = min === 1 ? 'Llegando' : min + ' min'; barra.style.width = (100 - min * 20) + '%'; }, 4000);
+
+    // Telefono que se inclina con el puntero
+    if (!quieto && window.matchMedia('(pointer: fine)').matches) {
+      document.querySelectorAll('.inclinable').forEach(function (tel) {
+        var zona = tel.closest('section');
+        zona.addEventListener('pointermove', function (e) {
+          var r = tel.getBoundingClientRect(), x = (e.clientX - (r.left + r.width / 2)) / window.innerWidth, y = (e.clientY - (r.top + r.height / 2)) / window.innerHeight;
+          tel.style.transform = 'rotateY(' + (x * 14).toFixed(2) + 'deg) rotateX(' + (-y * 10).toFixed(2) + 'deg)';
+        });
+        zona.addEventListener('pointerleave', function () { tel.style.transform = ''; });
+      });
+    }
+
+    // Brillo que sigue al puntero en los mosaicos
+    document.querySelectorAll('.mosaico').forEach(function (m) {
+      m.addEventListener('pointermove', function (e) { var r = m.getBoundingClientRect(); m.style.setProperty('--x', (e.clientX - r.left) + 'px'); m.style.setProperty('--y', (e.clientY - r.top) + 'px'); });
+    });
+
+    // Control segmentado de las tres vistas
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    var indicador = document.querySelector('.segmentos .indicador');
+    function moverIndicador(tab) { indicador.style.width = tab.offsetWidth + 'px'; indicador.style.transform = 'translateX(' + (tab.offsetLeft - 4) + 'px)'; }
+    function elegir(tab, foco) {
+      tabs.forEach(function (t) {
+        var activa = t === tab, vista = t.id.replace('t-', '');
+        t.setAttribute('aria-selected', activa); t.tabIndex = activa ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !activa;
+        document.querySelector('.capa[data-vista="' + vista + '"]').hidden = !activa;
+      });
+      moverIndicador(tab); if (foco) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { elegir(t); auto = false; });
+      t.addEventListener('keydown', function (e) {
+        var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (d) { e.preventDefault(); auto = false; elegir(tabs[(i + d + tabs.length) % tabs.length], true); }
+      });
+    });
+    window.addEventListener('resize', function () { moverIndicador(document.querySelector('[role="tab"][aria-selected="true"]')); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { moverIndicador(tabs[0]); });
+    moverIndicador(tabs[0]);
+
+    // Rota sola entre las vistas hasta que la persona elija una
+    var auto = !quieto, actual = 0;
+    setInterval(function () { if (!auto) return; actual = (actual + 1) % tabs.length; elegir(tabs[actual]); }, 5000);
+
+    // Copiar correo y telefono
+    document.querySelectorAll('[data-copiar]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var texto = b.dataset.copiar;
+        function listo() { b.textContent = 'Copiado'; setTimeout(function () { b.textContent = 'Copiar'; }, 1600); }
+        if (navigator.clipboard) navigator.clipboard.writeText(texto).then(listo, function () {});
+      });
+    });
+
+    if (quieto) document.querySelectorAll('svg').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+  })();
   </script>
 </body>
 </html>
