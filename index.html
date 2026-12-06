@@ -44,20 +44,23 @@
             <div class="pantalla">
               <div class="isla"></div>
               <svg viewBox="0 0 300 630" preserveAspectRatio="xMidYMid slice">
-                <g class="calle" stroke-width="14"><path d="M-20 140 H320"/><path d="M-20 300 H320"/><path d="M-20 470 H320"/><path d="M70 -20 V650"/><path d="M200 -20 V650"/></g>
-                <g class="calle" stroke-width="7"><path d="M-20 220 H320"/><path d="M-20 390 H320"/><path d="M135 -20 V650"/><path d="M265 -20 V650"/></g>
-                <path id="trazado" class="ruta" d="M70 40 V140 H200 V300 H70 V470 H265 V560"/>
-                <circle class="parada" cx="70" cy="140" r="8"/><circle class="parada" cx="200" cy="220" r="8"/><circle class="parada" cx="135" cy="300" r="8"/><circle class="parada" cx="70" cy="390" r="8"/><circle class="parada" cx="200" cy="470" r="8"/>
+                <g class="calle" stroke-width="9" transform="rotate(-14 150 300)"><path d="M-200 -120 H500"/><path d="M-200 -62 H500"/><path d="M-200 -4 H500"/><path d="M-200 54 H500"/><path d="M-200 112 H500"/><path d="M-200 170 H500"/><path d="M-200 228 H500"/><path d="M-200 286 H500"/><path d="M-200 344 H500"/><path d="M-200 402 H500"/><path d="M-200 460 H500"/><path d="M-200 518 H500"/><path d="M-200 576 H500"/><path d="M-200 634 H500"/><path d="M-200 692 H500"/><path d="M-200 750 H500"/><path d="M-220 -200 V900"/><path d="M-156 -200 V900"/><path d="M-92 -200 V900"/><path d="M-28 -200 V900"/><path d="M36 -200 V900"/><path d="M100 -200 V900"/><path d="M164 -200 V900"/><path d="M228 -200 V900"/><path d="M292 -200 V900"/><path d="M356 -200 V900"/><path d="M420 -200 V900"/><path d="M484 -200 V900"/><path d="M548 -200 V900"/></g>
+                <path class="ruta-borde" d="M95.0 92.8 L93.7 93.5 L95.4 98.4 L97.6 103.4 L106.7 125.3 L114.8 143.7 L120.2 156.6 L131.9 183.4 L138.6 199.2 L146.9 226.3 L158.3 265.7 L169.0 303.7 L174.5 322.7 L181.1 348.8 L189.1 375.1 L202.2 440.0 L190.2 374.4 L188.8 368.6 L184.7 349.3 L179.3 319.6 L174.1 293.5 L168.9 269.0 L184.3 267.3 L206.3 266.1 L202.3 251.6 L166.3 254.4 L168.9 268.9 L166.3 254.4 L163.5 242.1 L157.4 211.5 L152.1 188.0 L146.4 172.0 L139.3 161.1 L130.1 140.2 L116.1 111.0 L114.3 106.8 L109.1 98.3 L104.6 90.7 L103.9 90.0 L99.1 91.7 L95.0 92.7"/>
+                <path id="trazado" class="ruta" d="M95.0 92.8 L93.7 93.5 L95.4 98.4 L97.6 103.4 L106.7 125.3 L114.8 143.7 L120.2 156.6 L131.9 183.4 L138.6 199.2 L146.9 226.3 L158.3 265.7 L169.0 303.7 L174.5 322.7 L181.1 348.8 L189.1 375.1 L202.2 440.0 L190.2 374.4 L188.8 368.6 L184.7 349.3 L179.3 319.6 L174.1 293.5 L168.9 269.0 L184.3 267.3 L206.3 266.1 L202.3 251.6 L166.3 254.4 L168.9 268.9 L166.3 254.4 L163.5 242.1 L157.4 211.5 L152.1 188.0 L146.4 172.0 L139.3 161.1 L130.1 140.2 L116.1 111.0 L114.3 106.8 L109.1 98.3 L104.6 90.7 L103.9 90.0 L99.1 91.7 L95.0 92.7"/>
+                <circle class="parada" cx="146.1" cy="171.6" r="5.5"/><circle class="parada" cx="94.5" cy="92.0" r="5.5"/><circle class="parada" cx="124.5" cy="164.5" r="5.5"/><circle class="parada" cx="151.9" cy="242.1" r="5.5"/><circle class="parada" cx="163.4" cy="284.6" r="5.5"/><circle class="parada" cx="187.7" cy="373.1" r="5.5"/><circle class="parada" cx="172.5" cy="283.0" r="5.5"/><circle class="parada" cx="163.1" cy="238.4" r="5.5"/><circle class="parada" cx="205.1" cy="259.2" r="5.5"/><circle class="parada" cx="201.4" cy="438.9" r="5.5"/><circle class="parada" cx="155.3" cy="199.7" r="5.5"/><circle class="parada" cx="126.9" cy="134.4" r="5.5"/><circle class="parada" cx="112.7" cy="103.8" r="5.5"/><circle class="parada" cx="137.9" cy="197.7" r="5.5"/><circle class="parada" cx="173.6" cy="326.7" r="5.5"/>
+                <circle class="parada mia" cx="94.5" cy="92.0" r="8"/>
                 <g>
-                  <circle class="bus-halo" r="20"><animate attributeName="r" values="14;24;14" dur="2.4s" repeatCount="indefinite"/></circle>
-                  <circle class="bus" r="10"/>
-                  <animateMotion dur="16s" repeatCount="indefinite"><mpath href="#trazado"/></animateMotion>
+                  <circle class="bus-halo" r="18"><animate attributeName="r" values="12;22;12" dur="2.4s" repeatCount="indefinite"/></circle>
+                  <circle class="bus" r="9"/>
+                  <path class="bus-icono" d="M-4.5 -3.5 h9 v6 h-9 z M-4.5 -0.5 h9"/>
+                  <animateMotion dur="24s" repeatCount="indefinite"><mpath href="#trazado"/></animateMotion>
                 </g>
               </svg>
+              <div class="selector-ruta">RUTA PRINCIPAL <span>▾</span></div>
               <div class="hoja">
-                <small>Parada Parque Central</small>
+                <small>Tu parada · PARQUE CENTRAL</small>
                 <strong id="eta">4 min</strong>
-                <span class="verde">Ruta 1 · el bus viene en camino</span>
+                <span class="verde">Bus eléctrico LuKa · viene en camino</span>
                 <div class="barra"><b id="eta-barra"></b></div>
               </div>
             </div>
@@ -94,32 +97,49 @@
               <div class="pantalla">
                 <div class="isla"></div>
                 <div class="capa" data-vista="pasajero">
-                  <div class="ui">
-                    <h4>Paradas cercanas</h4>
-                    <div class="fila"><div><b>Parque Central</b><small>Ruta 1 · a 120 m</small></div><span class="chip">4 min</span></div>
-                    <div class="fila"><div><b>Mercado Municipal</b><small>Ruta 1 · a 450 m</small></div><span class="chip">9 min</span></div>
-                    <div class="fila"><div><b>Terminal</b><small>Ruta 2 · a 800 m</small></div><span class="chip gris">16 min</span></div>
-                    <div class="fila"><div><b>Avisar al conductor</b><small>Hay personas esperando</small></div><span class="chip">Reservado</span></div>
+                  <svg viewBox="0 0 300 630" preserveAspectRatio="xMidYMid slice">
+                <g class="calle" stroke-width="9" transform="rotate(-14 150 300)"><path d="M-200 -120 H500"/><path d="M-200 -62 H500"/><path d="M-200 -4 H500"/><path d="M-200 54 H500"/><path d="M-200 112 H500"/><path d="M-200 170 H500"/><path d="M-200 228 H500"/><path d="M-200 286 H500"/><path d="M-200 344 H500"/><path d="M-200 402 H500"/><path d="M-200 460 H500"/><path d="M-200 518 H500"/><path d="M-200 576 H500"/><path d="M-200 634 H500"/><path d="M-200 692 H500"/><path d="M-200 750 H500"/><path d="M-220 -200 V900"/><path d="M-156 -200 V900"/><path d="M-92 -200 V900"/><path d="M-28 -200 V900"/><path d="M36 -200 V900"/><path d="M100 -200 V900"/><path d="M164 -200 V900"/><path d="M228 -200 V900"/><path d="M292 -200 V900"/><path d="M356 -200 V900"/><path d="M420 -200 V900"/><path d="M484 -200 V900"/><path d="M548 -200 V900"/></g>
+                <path class="ruta-borde" d="M95.0 92.8 L93.7 93.5 L95.4 98.4 L97.6 103.4 L106.7 125.3 L114.8 143.7 L120.2 156.6 L131.9 183.4 L138.6 199.2 L146.9 226.3 L158.3 265.7 L169.0 303.7 L174.5 322.7 L181.1 348.8 L189.1 375.1 L202.2 440.0 L190.2 374.4 L188.8 368.6 L184.7 349.3 L179.3 319.6 L174.1 293.5 L168.9 269.0 L184.3 267.3 L206.3 266.1 L202.3 251.6 L166.3 254.4 L168.9 268.9 L166.3 254.4 L163.5 242.1 L157.4 211.5 L152.1 188.0 L146.4 172.0 L139.3 161.1 L130.1 140.2 L116.1 111.0 L114.3 106.8 L109.1 98.3 L104.6 90.7 L103.9 90.0 L99.1 91.7 L95.0 92.7"/>
+                <path id="trazado2" class="ruta" d="M95.0 92.8 L93.7 93.5 L95.4 98.4 L97.6 103.4 L106.7 125.3 L114.8 143.7 L120.2 156.6 L131.9 183.4 L138.6 199.2 L146.9 226.3 L158.3 265.7 L169.0 303.7 L174.5 322.7 L181.1 348.8 L189.1 375.1 L202.2 440.0 L190.2 374.4 L188.8 368.6 L184.7 349.3 L179.3 319.6 L174.1 293.5 L168.9 269.0 L184.3 267.3 L206.3 266.1 L202.3 251.6 L166.3 254.4 L168.9 268.9 L166.3 254.4 L163.5 242.1 L157.4 211.5 L152.1 188.0 L146.4 172.0 L139.3 161.1 L130.1 140.2 L116.1 111.0 L114.3 106.8 L109.1 98.3 L104.6 90.7 L103.9 90.0 L99.1 91.7 L95.0 92.7"/>
+                <circle class="parada" cx="146.1" cy="171.6" r="5.5"/><circle class="parada" cx="94.5" cy="92.0" r="5.5"/><circle class="parada" cx="124.5" cy="164.5" r="5.5"/><circle class="parada" cx="151.9" cy="242.1" r="5.5"/><circle class="parada" cx="163.4" cy="284.6" r="5.5"/><circle class="parada" cx="187.7" cy="373.1" r="5.5"/><circle class="parada" cx="172.5" cy="283.0" r="5.5"/><circle class="parada" cx="163.1" cy="238.4" r="5.5"/><circle class="parada" cx="205.1" cy="259.2" r="5.5"/><circle class="parada" cx="201.4" cy="438.9" r="5.5"/><circle class="parada" cx="155.3" cy="199.7" r="5.5"/><circle class="parada" cx="126.9" cy="134.4" r="5.5"/><circle class="parada" cx="112.7" cy="103.8" r="5.5"/><circle class="parada" cx="137.9" cy="197.7" r="5.5"/><circle class="parada" cx="173.6" cy="326.7" r="5.5"/>
+                <circle class="parada mia" cx="94.5" cy="92.0" r="8"/>
+                <g>
+                  <circle class="bus-halo" r="18"><animate attributeName="r" values="12;22;12" dur="2.4s" repeatCount="indefinite"/></circle>
+                  <circle class="bus" r="9"/>
+                  <path class="bus-icono" d="M-4.5 -3.5 h9 v6 h-9 z M-4.5 -0.5 h9"/>
+                  <animateMotion dur="30s" repeatCount="indefinite"><mpath href="#trazado2"/></animateMotion>
+                </g>
+              </svg>
+                  <div class="selector-ruta">RUTA PRINCIPAL <span>▾</span></div>
+                  <div class="hoja">
+                    <small>En tu parada</small>
+                    <b class="parada-nombre">PARQUE CENTRAL</b>
+                    <div class="fila-eta"><strong>4</strong><span>MIN<br>DE AVISO</span></div>
+                    <div class="aviso-listo">Ya avisamos que estás esperando</div>
                   </div>
                 </div>
                 <div class="capa" data-vista="conductor" hidden>
                   <div class="ui">
-                    <h4>Recorrido · Ruta 1</h4>
-                    <div class="fila"><div><small>Pasajeros a bordo</small><span class="grande">18</span></div><span class="chip">de 25</span></div>
-                    <div class="fila"><div><b>Parque Central</b><small>3 personas esperando</small></div><span class="chip">Siguiente</span></div>
-                    <div class="fila"><div><b>Mercado Municipal</b><small>1 persona esperando</small></div><span class="chip gris">Después</span></div>
-                    <div class="fila"><div><b>Escuela Normal</b><small>Atendida 07:42</small></div><span class="chip gris">Lista</span></div>
+                    <div class="cab"><span class="chip">En ruta</span><h4>RUTA PRINCIPAL</h4><small>Bus eléctrico LuKa AL2723</small></div>
+                    <div class="fila carga"><div><small>Carga del bus</small><span class="grande">18 <em>de 25</em></span><div class="barra"><b style="width:72%"></b></div></div></div>
+                    <small class="subtitulo">Paradas de tu recorrido</small>
+                    <div class="fila hecha"><div><b>PARQUE CENTRAL</b><small>Atendida 07:42</small></div><span class="chip gris">✓</span></div>
+                    <div class="fila proxima"><div><span class="mini">Próxima parada</span><b>BANCO ANTIGUA</b><small>3 esperando</small></div><span class="boton-mini">Marcar atendida</span></div>
+                    <div class="fila"><div><b>LA APLICACION</b><small>1 esperando</small></div></div>
+                    <div class="fila"><div><b>LA GRANJITA</b><small>Sin reservas</small></div></div>
                   </div>
                 </div>
                 <div class="capa" data-vista="muni" hidden>
                   <div class="ui">
-                    <h4>Demanda de hoy</h4>
-                    <div class="fila"><div><small>Reservas atendidas</small><span class="grande">142</span></div><span class="chip">+12%</span></div>
-                    <div class="fila" style="display:block;padding:0">
-                      <div class="barras"><span style="height:35%"></span><span style="height:60%;animation-delay:.05s"></span><span style="height:90%;animation-delay:.1s"></span><span style="height:70%;animation-delay:.15s"></span><span style="height:45%;animation-delay:.2s"></span><span style="height:55%;animation-delay:.25s"></span><span style="height:80%;animation-delay:.3s"></span><span style="height:40%;animation-delay:.35s"></span></div>
+                    <div class="cab"><h4>Estado del servicio</h4><small>Todas las rutas y sus buses. Se actualiza cada 30 segundos.</small></div>
+                    <div class="fila"><div><b>RUTA PRINCIPAL</b><small>Bus eléctrico LuKa AL2723</small></div><span class="chip"><i class="punto"></i>Transmitiendo</span></div>
+                    <div class="fila"><div><b>RUTA SECUNDARIA</b><small>BUS-02</small></div><span class="chip gris">Sin posiciones</span></div>
+                    <div class="fila bloque"><small>Reservas por hora</small><div class="barras"><span style="height:4%;animation-delay:0.00s" title="6:00 · 1 reservas"></span><span style="height:36%;animation-delay:0.04s" title="7:00 · 14 reservas"></span><span style="height:23%;animation-delay:0.08s" title="8:00 · 9 reservas"></span><span style="height:36%;animation-delay:0.12s" title="9:00 · 14 reservas"></span><span style="height:62%;animation-delay:0.16s" title="10:00 · 24 reservas"></span><span style="height:56%;animation-delay:0.20s" title="11:00 · 22 reservas"></span><span style="height:56%;animation-delay:0.24s" title="12:00 · 22 reservas"></span><span style="height:38%;animation-delay:0.28s" title="13:00 · 15 reservas"></span><span style="height:33%;animation-delay:0.32s" title="14:00 · 13 reservas"></span><span style="height:77%;animation-delay:0.36s" title="15:00 · 30 reservas"></span><span style="height:79%;animation-delay:0.40s" title="16:00 · 31 reservas"></span><span style="height:100%;animation-delay:0.44s" title="17:00 · 39 reservas"></span><span style="height:36%;animation-delay:0.48s" title="18:00 · 14 reservas"></span><span style="height:5%;animation-delay:0.52s" title="19:00 · 2 reservas"></span><span style="height:4%;animation-delay:0.56s" title="20:00 · 1 reservas"></span></div><div class="eje"><span>6:00</span><span>13:00</span><span>20:00</span></div></div>
+                    <div class="fila bloque"><small>Paradas con más reservas</small>
+                      <div class="top"><span>PARQUE CENTRAL</span><b>67</b></div>
+                      <div class="top"><span>PARQUE EL PORVENIR</span><b>24</b></div>
+                      <div class="top"><span>PURIFICADORA</span><b>19</b></div>
                     </div>
-                    <div class="fila"><div><b>Buses en ruta</b><small>Ruta 1 y Ruta 2</small></div><span class="chip">2 activos</span></div>
-                    <div class="fila"><div><b>Exportar datos</b><small>Recorridos y demanda</small></div><span class="chip gris">CSV</span></div>
                   </div>
                 </div>
               </div>
@@ -130,7 +150,7 @@
             <div role="tabpanel" id="v-pasajero" aria-labelledby="t-pasajero">
               <h3>Sepa cuándo llega.</h3>
               <p>Mapa en vivo, rutas, paradas y tiempo estimado de llegada desde el teléfono, sin descargar nada.</p>
-              <ul><li>Paradas cercanas ordenadas por distancia</li><li>Aviso al conductor de que hay personas esperando</li><li>Notificación cuando el bus se acerca</li></ul>
+              <ul><li>El bus en el mapa sobre el trazado real de la ruta</li><li>Aviso al conductor de que hay personas esperando</li><li>Notificación cuando el bus se acerca</li></ul>
             </div>
             <div role="tabpanel" id="v-conductor" aria-labelledby="t-conductor" hidden>
               <h3>El recorrido, a la vista.</h3>
@@ -139,7 +159,7 @@
             </div>
             <div role="tabpanel" id="v-muni" aria-labelledby="t-muni" hidden>
               <h3>Datos para decidir.</h3>
-              <p>La municipalidad administra rutas, paradas, buses y conductores, y mide la demanda real de cada parada.</p>
+              <p>La municipalidad ve el estado de cada ruta y de cada bus, y la demanda real: en Jalapa, la hora con más reservas es de 17:00 a 18:00.</p>
               <ul><li>Históricos de recorridos y de demanda</li><li>Conductores sin límite</li><li>Exportación de datos</li></ul>
             </div>
           </div>
