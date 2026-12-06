@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LADS Soluciones Tecnológicas</title>
+  <meta name="description" content="Software como servicio para municipalidades de Guatemala: transporte público con rastreo GPS en tiempo real.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="ancho">
+      <a class="marca" href="/">LADS</a>
+      <nav aria-label="Principal">
+        <a href="#transporte">Transporte</a>
+        <a href="#servicio">Servicio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="ancho">
+        <p class="antetitulo">Transporte municipal</p>
+        <h1>El bus, en tiempo real.</h1>
+        <p class="bajada">Los vecinos ven dónde viene el bus y cuánto falta para que llegue a su parada.</p>
+        <div class="acciones">
+          <a class="pastilla" href="#contacto">Contáctenos</a>
+          <a class="mas" href="#transporte">Ver cómo funciona</a>
+        </div>
+
+        <div class="escena" aria-hidden="true">
+          <div class="telefono">
+            <div class="pantalla">
+              <div class="isla"></div>
+              <svg viewBox="0 0 300 630" preserveAspectRatio="xMidYMid slice">
+                <g class="calle" stroke-width="14">
+                  <path d="M-20 140 H320"/><path d="M-20 300 H320"/><path d="M-20 470 H320"/>
+                  <path d="M70 -20 V650"/><path d="M200 -20 V650"/>
+                </g>
+                <g class="calle" stroke-width="7">
+                  <path d="M-20 220 H320"/><path d="M-20 390 H320"/><path d="M135 -20 V650"/><path d="M265 -20 V650"/>
+                </g>
+                <path id="trazado" class="ruta" d="M70 40 V140 H200 V300 H70 V470 H265 V560"/>
+                <circle class="parada" cx="70" cy="140" r="8"/>
+                <circle class="parada" cx="200" cy="220" r="8"/>
+                <circle class="parada" cx="135" cy="300" r="8"/>
+                <circle class="parada" cx="70" cy="390" r="8"/>
+                <circle class="parada" cx="200" cy="470" r="8"/>
+                <g>
+                  <circle class="bus-halo" r="20"><animate attributeName="r" values="14;24;14" dur="2.4s" repeatCount="indefinite"/></circle>
+                  <circle class="bus" r="10"/>
+                  <animateMotion dur="16s" repeatCount="indefinite" rotate="0"><mpath href="#trazado"/></animateMotion>
+                </g>
+              </svg>
+              <div class="tarjeta-eta">
+                <small>Parada Parque Central</small>
+                <strong>4 min</strong>
+                <span>Ruta 1 · el bus viene en camino</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cifras" aria-label="El sistema en números">
+      <div class="ancho">
+        <div class="cifra"><strong>3,700</strong><span>posiciones GPS al día por bus</span></div>
+        <div class="cifra"><strong>24/7</strong><span>sistema en línea</span></div>
+        <div class="cifra"><strong>1 día</strong><span>entre cada respaldo de los datos</span></div>
+        <div class="cifra"><strong>5 rutas</strong><span>incluidas en el servicio</span></div>
+      </div>
+    </section>
+
+    <section id="transporte" class="mosaicos" aria-label="Partes del sistema">
+      <div class="rejilla">
+        <article class="mosaico oscuro">
+          <span class="etiqueta">Pasajeros</span>
+          <h2>Sepa cuándo llega.</h2>
+          <p>Mapa en vivo, rutas, paradas y tiempo estimado de llegada desde el teléfono, sin descargar nada.</p>
+          <ul><li>Aviso al conductor de que hay personas esperando</li><li>Notificación cuando el bus se acerca</li></ul>
+        </article>
+        <article class="mosaico">
+          <span class="etiqueta">Conductores</span>
+          <h2>El recorrido, a la vista.</h2>
+          <p>Paradas con personas esperando, paradas atendidas y la carga del bus en un panel sencillo.</p>
+          <ul><li>Registro de subidas y bajadas</li><li>Pensado para usarse en ruta</li></ul>
+        </article>
+        <article class="mosaico">
+          <span class="etiqueta">Municipalidad</span>
+          <h2>Datos para decidir.</h2>
+          <p>Administración de rutas, paradas, buses y conductores, con históricos de recorridos y de demanda por parada.</p>
+          <ul><li>Exportación de datos</li><li>Conductores sin límite</li></ul>
+        </article>
+        <article class="mosaico oscuro">
+          <span class="etiqueta">Equipo a bordo</span>
+          <h2>Instalado y conectado.</h2>
+          <p>Suministramos, instalamos y configuramos el rastreador GPS y la conectividad de cada bus.</p>
+          <ul><li>Chip de datos incluido</li><li>Instalación por nuestra cuenta</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicio" class="servicio">
+      <div class="ancho">
+        <h2>Software como servicio.</h2>
+        <p class="bajada">Una cuota mensual. Nosotros lo mantenemos funcionando.</p>
+        <div class="incluye">
+          <div><h3>Alojamiento</h3><p>Servidores en la nube, dominio y certificados de seguridad.</p></div>
+          <div><h3>Monitoreo</h3><p>Alertas automáticas si algo falla, de día y de noche.</p></div>
+          <div><h3>Respaldos</h3><p>Copia diaria de la base de datos, verificada cada noche.</p></div>
+          <div><h3>Soporte</h3><p>Atención de 6:00 a 22:00 y horas de mejoras incluidas cada mes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div class="ancho">
+        <h2>Hablemos.</h2>
+        <p class="bajada">Llevamos el sistema a su municipio.</p>
+        <div class="datos">
+          <div><small>Correo</small><a href="mailto:contacto@lads.com.gt">contacto@lads.com.gt</a></div>
+          <div><small>Teléfono</small><a href="tel:+50247559757">+502 4755 9757</a></div>
+          <div><small>Ubicación</small><span>Jalapa, Guatemala</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="ancho">
+      <span>© 2026 LADS Soluciones Tecnológicas. Todos los derechos reservados.</span>
+      <a href="privacidad.html">Política de privacidad</a>
+    </div>
+  </footer>
+  <script>
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('svg').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+    }
+  </script>
+</body>
+</html>
