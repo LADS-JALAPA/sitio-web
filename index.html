@@ -93,7 +93,7 @@
 
         <div class="vistas-cuerpo">
           <div class="escena" aria-hidden="true">
-            <div class="telefono inclinable">
+            <div class="telefono inclinable" data-dispositivo="telefono">
               <div class="pantalla">
                 <div class="isla"></div>
                 <div class="capa" data-vista="pasajero">
@@ -129,20 +129,34 @@
                     <div class="fila"><div><b>LA GRANJITA</b><small>Sin reservas</small></div></div>
                   </div>
                 </div>
-                <div class="capa" data-vista="muni" hidden>
-                  <div class="ui">
-                    <div class="cab"><h4>Estado del servicio</h4><small>Todas las rutas y sus buses. Se actualiza cada 30 segundos.</small></div>
-                    <div class="fila"><div><b>RUTA PRINCIPAL</b><small>Bus eléctrico LuKa AL2723</small></div><span class="chip"><i class="punto"></i>Transmitiendo</span></div>
-                    <div class="fila"><div><b>RUTA SECUNDARIA</b><small>BUS-02</small></div><span class="chip gris">Sin posiciones</span></div>
-                    <div class="fila bloque"><small>Reservas por hora</small><div class="barras"><span style="height:4%;animation-delay:0.00s" title="6:00 · 1 reservas"></span><span style="height:36%;animation-delay:0.04s" title="7:00 · 14 reservas"></span><span style="height:23%;animation-delay:0.08s" title="8:00 · 9 reservas"></span><span style="height:36%;animation-delay:0.12s" title="9:00 · 14 reservas"></span><span style="height:62%;animation-delay:0.16s" title="10:00 · 24 reservas"></span><span style="height:56%;animation-delay:0.20s" title="11:00 · 22 reservas"></span><span style="height:56%;animation-delay:0.24s" title="12:00 · 22 reservas"></span><span style="height:38%;animation-delay:0.28s" title="13:00 · 15 reservas"></span><span style="height:33%;animation-delay:0.32s" title="14:00 · 13 reservas"></span><span style="height:77%;animation-delay:0.36s" title="15:00 · 30 reservas"></span><span style="height:79%;animation-delay:0.40s" title="16:00 · 31 reservas"></span><span style="height:100%;animation-delay:0.44s" title="17:00 · 39 reservas"></span><span style="height:36%;animation-delay:0.48s" title="18:00 · 14 reservas"></span><span style="height:5%;animation-delay:0.52s" title="19:00 · 2 reservas"></span><span style="height:4%;animation-delay:0.56s" title="20:00 · 1 reservas"></span></div><div class="eje"><span>6:00</span><span>13:00</span><span>20:00</span></div></div>
-                    <div class="fila bloque"><small>Paradas con más reservas</small>
-                      <div class="top"><span>PARQUE CENTRAL</span><b>67</b></div>
-                      <div class="top"><span>PARQUE EL PORVENIR</span><b>24</b></div>
-                      <div class="top"><span>PURIFICADORA</span><b>19</b></div>
+              </div>
+            </div>
+                      <div class="mac" data-dispositivo="mac" hidden>
+              <div class="mac-pantalla">
+                <div class="adm">
+                  <div class="adm-barra"><b>Administrador</b><span>Mi Bus Jalapa</span></div>
+                  <div class="adm-pestanas"><span class="activa">Estado del servicio</span><span>Opiniones</span><span>Pasajeros subidos</span><span>Corregir rutas</span><span>Exportar datos</span></div>
+                  <div class="adm-cuerpo">
+                    <div class="adm-encabezado"><div><h5>Estado del servicio</h5><small>Todas las rutas y sus buses. Se actualiza cada 30 segundos.</small></div><div class="adm-kpi"><b>3</b><small>buses en servicio</small></div></div>
+                    <div class="adm-tabla">
+                      <div class="adm-fila adm-cab"><span>Ruta</span><span>Bus asignado</span><span>Estado del bus</span><span>Reservas activas</span></div>
+                      <div class="adm-fila"><span>RUTA PRINCIPAL</span><span>Bus eléctrico LuKa AL2723</span><span><i class="estado"><i class="punto"></i>Transmitiendo</i></span><span>3</span></div>
+                      <div class="adm-fila"><span>RUTA PRINCIPAL</span><span>BUS-01</span><span><i class="estado"><i class="punto"></i>Transmitiendo</i></span><span>1</span></div>
+                      <div class="adm-fila"><span>RUTA SECUNDARIA</span><span>BUS-02</span><span><i class="estado"><i class="punto"></i>Transmitiendo</i></span><span>2</span></div>
+                    </div>
+                    <div class="adm-dos">
+                      <div class="adm-tarjeta"><small>Reservas por hora</small><div class="adm-barras"><span style="height:4%;animation-delay:0.00s"></span><span style="height:36%;animation-delay:0.04s"></span><span style="height:23%;animation-delay:0.08s"></span><span style="height:36%;animation-delay:0.12s"></span><span style="height:62%;animation-delay:0.16s"></span><span style="height:56%;animation-delay:0.20s"></span><span style="height:56%;animation-delay:0.24s"></span><span style="height:38%;animation-delay:0.28s"></span><span style="height:33%;animation-delay:0.32s"></span><span style="height:77%;animation-delay:0.36s"></span><span style="height:79%;animation-delay:0.40s"></span><span style="height:100%;animation-delay:0.44s"></span><span style="height:36%;animation-delay:0.48s"></span><span style="height:5%;animation-delay:0.52s"></span><span style="height:4%;animation-delay:0.56s"></span></div><div class="adm-eje"><span>6:00</span><span>13:00</span><span>20:00</span></div></div>
+                      <div class="adm-tarjeta"><small>Paradas con más reservas</small>
+                        <div class="adm-top"><span>PARQUE CENTRAL</span><b>67</b></div>
+                        <div class="adm-top"><span>PARQUE EL PORVENIR</span><b>24</b></div>
+                        <div class="adm-top"><span>PURIFICADORA</span><b>19</b></div>
+                        <div class="adm-top"><span>MUNDO DE LAS BATERIAS</span><b>19</b></div>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
+              <div class="mac-base"></div>
             </div>
           </div>
 
@@ -159,7 +173,7 @@
             </div>
             <div role="tabpanel" id="v-muni" aria-labelledby="t-muni" hidden>
               <h3>Datos para decidir.</h3>
-              <p>La municipalidad ve el estado de cada ruta y de cada bus, y la demanda real: en Jalapa, la hora con más reservas es de 17:00 a 18:00.</p>
+              <p>Desde la computadora, el administrador ve el estado de cada ruta y de cada bus, y la demanda real: en Jalapa, la hora con más reservas es de 17:00 a 18:00.</p>
               <ul><li>Históricos de recorridos y de demanda</li><li>Conductores sin límite</li><li>Exportación de datos</li></ul>
             </div>
           </div>
@@ -320,8 +334,12 @@
         var activa = t === tab, vista = t.id.replace('t-', '');
         t.setAttribute('aria-selected', activa); t.tabIndex = activa ? 0 : -1;
         document.getElementById(t.getAttribute('aria-controls')).hidden = !activa;
-        document.querySelector('.capa[data-vista="' + vista + '"]').hidden = !activa;
+        var capa = document.querySelector('.capa[data-vista="' + vista + '"]'); if (capa) capa.hidden = !activa;
       });
+      var esMuni = tab.id === 't-muni';
+      document.querySelector('[data-dispositivo="mac"]').hidden = !esMuni;
+      document.querySelector('[data-dispositivo="telefono"]').hidden = esMuni;
+      document.querySelector('.vistas-cuerpo').classList.toggle('con-mac', esMuni);
       moverIndicador(tab); if (foco) tab.focus();
     }
     tabs.forEach(function (t, i) {
@@ -332,7 +350,9 @@
       });
     });
     window.addEventListener('resize', function () { moverIndicador(document.querySelector('[role="tab"][aria-selected="true"]')); });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { moverIndicador(tabs[0]); });
+    function moverSeleccionada() { moverIndicador(document.querySelector('[role="tab"][aria-selected="true"]')); }
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(moverSeleccionada);
+    window.addEventListener('load', moverSeleccionada);
     moverIndicador(tabs[0]);
 
     // Rota sola entre las vistas hasta que la persona elija una
