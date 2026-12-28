@@ -224,6 +224,10 @@ footer a { color: var(--texto); opacity: .8; }
 .documento .fecha { color: var(--suave); margin: 0 0 40px; }
 .documento h2 { font-size: 24px; letter-spacing: -.02em; margin: 44px 0 10px; }
 .documento p { margin: 0 0 14px; }
+.documento :is(ol, ul) { margin: 0 0 14px; padding-left: 22px; }
+.documento li + li { margin-top: 6px; }
+.documento .municipios { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.documento .municipios a { display: inline-block; padding: 10px 18px; border: 1px solid var(--borde); border-radius: 10px; font-weight: 600; text-decoration: none; }
 .tabla { overflow-x: auto; margin: 8px 0 16px; }
 .documento table { width: 100%; border-collapse: collapse; font-size: 15px; }
 .documento th, .documento td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--borde); }
