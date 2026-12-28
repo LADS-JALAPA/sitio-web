@@ -52,7 +52,7 @@
     var ang = function (p, q) { return Math.atan2(q[1] - p[1], q[0] - p[0]) * 180 / Math.PI + 90; };
     var mez = function (p, q, u) { return [p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u]; };
     var linea = $('i-linea'); linea.setAttribute('stroke-dasharray', largo); linea.setAttribute('stroke-dashoffset', largo);
-    var VEL = 1.3, FIN = 6.0, inicio = null, cerrado = false;
+    var VEL = 1.3, FIN = 6.0, PUNTOS = 3.8, inicio = null, cerrado = false;
     function cerrar() {
       if (cerrado) return; cerrado = true;
       intro.classList.add('saliendo');
@@ -63,7 +63,8 @@
     function cuadro(ahora) {
       if (cerrado) return;
       if (inicio === null) inicio = ahora;
-      var t = (ahora - inicio) / 1000 * VEL;
+      // Fase de los puntos (t 0 a PUNTOS) al doble de velocidad; lo que sigue conserva su ritmo y empieza antes
+      var tr = (ahora - inicio) / 1000 * VEL, t = tr < PUNTOS / 2 ? tr * 2 : tr + PUNTOS / 2;
       linea.setAttribute('stroke-dashoffset', largo * (1 - suave(c(t / .7))));
       $('i-n0').setAttribute('opacity', c(t / .25)); $('i-n1').setAttribute('opacity', c((t - .15) / .25)); $('i-n2').setAttribute('opacity', c((t - .3) / .25));
       $('i-punteada').setAttribute('opacity', c((t - .45) / .25)); $('i-gris').setAttribute('opacity', c((t - .5) / .4));
